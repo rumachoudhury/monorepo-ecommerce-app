@@ -65,7 +65,7 @@ Features:
 ### AI Assistant
 
 <!-- <img src="./screenshots/ai.png" alt="AI Assistant" width="400" height="300" /> -->
-<img src="./ai.png" alt="AI Assistant" width="400" height="300" />
+<img src="./screenshots/ai.png" alt="AI Assistant" width="400" height="300" />
 
 ---
 
