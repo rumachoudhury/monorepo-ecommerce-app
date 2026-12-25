@@ -2,7 +2,7 @@
 
 import React, { useState } from "react";
 import DashboardPage from "./dashboard/page";
-import Sidebar from "@/components/Sidebar";
+// import Sidebar from "@/components/Sidebar";
 
 type Message = {
   role: "user" | "bot";
@@ -98,7 +98,7 @@ export default function AdminHome() {
 
   return (
     <div className="flex min-h-screen bg-gray-200 relative">
-      <Sidebar />
+      {/* <Sidebar /> */}
 
       <div className="flex-1 p-6">
         <DashboardPage />
