@@ -81,7 +81,8 @@ export default function AdminHome() {
         ...prev,
         {
           role: "bot",
-          text: "Cannot connect to backend (n8n not responding)",
+          // text: "Cannot connect to backend (n8n not responding)",
+          text: "AI agent is temporarily unavailable because the backend (n8n) is not responding.",
         },
       ]);
     }
